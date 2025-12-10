@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elite Vanguard | Performance Tools</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              graphite: {
+                950: '#050505',
+                900: '#0a0a0a',
+                800: '#121212',
+                700: '#1c1c1c',
+              },
+              chrome: {
+                100: '#ffffff',
+                200: '#e5e5e5',
+                300: '#d4d4d4',
+                500: '#737373',
+              },
+              metal: {
+                red: '#7f1d1d', // heavy red
+                crimson: '#991b1b', // accent
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            backgroundImage: {
+              'chrome-gradient': 'linear-gradient(135deg, #ffffff 0%, #e5e7eb 40%, #9ca3af 100%)',
+              'metal-red-gradient': 'linear-gradient(135deg, #7f1d1d 0%, #450a0a 100%)',
+            }
+          },
+        },
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+      body {
+        background-color: #050505;
+        color: #e5e5e5;
+      }
+      
+      /* Animação de brilho passando pelo texto */
+      @keyframes shine-swipe {
+        0% { background-position: 200% center; }
+        100% { background-position: -200% center; }
+      }
+
+      .text-chrome {
+        /* Base metálica estática */
+        background: linear-gradient(
+          110deg, 
+          #737373 0%, 
+          #d4d4d4 10%, 
+          #ffffff 20%, 
+          #d4d4d4 30%, 
+          #737373 100%
+        );
+        background-size: 200% auto;
+        background-position: 200% center; /* Estado inicial "desligado" (cinza metálico) */
+        
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        color: transparent;
+        
+        /* Correção para acentos cortados */
+        padding-bottom: 0.1em;
+        padding-top: 0.1em;
+        line-height: 1.4; 
+        display: inline-block;
+        
+        filter: drop-shadow(0px 0px 0px rgba(255,255,255,0));
+        transition: filter 0.3s ease;
+      }
+
+      .shine-active {
+        animation: shine-swipe 6s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+        filter: drop-shadow(0px 0px 8px rgba(255,255,255,0.15));
+      }
+      
+      .border-glow {
+        box-shadow: 0 0 15px rgba(127, 29, 29, 0.1);
+      }
+      .clip-diagonal {
+        clip-path: polygon(0 0, 100% 0, 100% 95%, 0 100%);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

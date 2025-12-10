@@ -1,0 +1,99 @@
+{
+  "welcome": { "title": "Bienvenue à Elite Vanguard" },
+  "button": { 
+    "buy_now": "Acheter maintenant",
+    "discord_copied": "Nom d'utilisateur Discord @masaricoss copié ! Contactez-nous par DM ou rejoignez notre serveur Discord pour plus d'informations."
+  },
+  "video": { "next": "Vidéo suivante", "prev": "Vidéo précédente" },
+  "nav": {
+    "showcase": "Showcase",
+    "security": "Sécurité",
+    "tools": "Outils",
+    "discord_copied": "Nom d'utilisateur Discord @masaricoss copié ! Contactez-nous par DM ou rejoignez notre serveur Discord pour plus d'informations."
+  },
+  "hero": {
+    "precision": "PRÉCISION",
+    "absolute": "ABSOLUE",
+    "description": "Outils 100% externes, sans risque de bannissement. Développés pour que vous deveniez le meilleur. Votre nom en haut, votre chance de briller.",
+    "button_catalog": "Accéder au catalogue",
+    "stealth": "Indétectable"
+  },
+  "features": [
+    { "title": "Sécurité de l'élite", "desc": "Architecture externe qui n'interagit pas de manière intrusive avec la mémoire du jeu." },
+    { "title": "Calibration Humaine", "desc": "Algorithmes de lissage qui reproduisent parfaitement les mouvements humains professionnels." },
+    { "title": "Garantie Anti-Ban", "desc": "Testé de façon exhaustive. Notre technologie fonctionne dans l'ombre, totalement invisible." }
+  ],
+  "products": {
+    "arsenal": "ARSENAL DISPONIBLE",
+    "select_advantage": "Sélectionnez votre avantage",
+    "lifetime_access": "Accès à Vie",
+    "buy": "Acheter"
+  },
+  "banner": {
+    "cta": "REJOIGNEZ L'ÉLITE",
+    "desc": "Support dédié et mises à jour constantes. Ne jouez pas seulement pour participer, jouez pour dominer avec une sécurité totale.",
+    "discord": "Contacter sur Discord"
+  },
+  "footer": {
+    "terms": "Conditions d'utilisation",
+    "discord": "Discord : @masaricoss",
+    "legal": "Conditions d'utilisation",
+    "privacy": "Confidentialité",
+    "refund": "Remboursement",
+    "contact": "Contact",
+    "support": "Support 24/7",
+    "rights": "Tous droits réservés.",
+    "design_system": "Design System: Chrome/Graphite"
+  },
+  "product": {
+    "status": {
+      "active": "Actif",
+      "private": "Privé"
+    },
+    "aim_color_flex": {
+      "name": "AIM COLOR FLEX",
+      "tagline": "Accès complet aux paramètres internes de l’aim color.",
+      "features": [
+        "Exécution 100% Externe et Indétectable",
+        "Paramètres Avancés et Personnalisables Pour Tout FPS",
+        "Contrôle Absolu Sur les Réglages",
+        "Compatible avec Plusieurs Jeux et Scénarios"
+      ]
+    },
+    "aim_color_adapts": {
+      "name": "AIM COLOR ADAPTS",
+      "tagline": "Configuration simplifiée et efficacité immédiate.",
+      "features": [
+        "100% Externe et Indétectable",
+        "Parfait pour les Plateformes Comme Kovaak’s et Aim Lab",
+        "Activation Immédiate — Prêt à Utiliser",
+        "Compatible avec Toute Routine d’Entraînement"
+      ]
+    },
+    "macro_suite": {
+      "name": "MACRO SUITE",
+      "tagline": "Développement sur demande.",
+      "features": [
+        "Adapté Pour Tout Jeu Demandé",
+        "Entièrement Personnalisé",
+        "Mises à jour prioritaires",
+        "Testé et Optimisé Individuellement",
+        "Sûr et Anti-Ban"
+      ]
+    }
+  },
+  "demo_videos": {
+    "1": {
+      "title": "SECURE AIM",
+      "description": "Exécution isolée avec sécurité maximale."
+    },
+    "2": {
+      "title": "PRECISION OVERLAY",
+      "description": "Compatibilité universelle avec tous les titres."
+    },
+    "3": {
+      "title": "EXTERNAL CORE",
+      "description": "Fonctionnement 100% externe : rien n’est injecté, altéré ou manipulé dans le jeu."
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "welcome": { "title": "Welcome to Elite Vanguard" },
+  "button": { 
+    "buy_now": "Buy now",
+    "discord_copied": "Discord username @masaricoss copied! Contact us via DM or join our Discord server for more information."
+  },
+  "video": { "next": "Next video", "prev": "Previous video" },
+  "nav": {
+    "showcase": "Showcase",
+    "security": "Security",
+    "tools": "Tools",
+    "discord_copied": "Discord username @masaricoss copied! Contact us via DM or join our Discord server for more information."
+  },
+  "hero": {
+    "precision": "PRECISION",
+    "absolute": "ABSOLUTE",
+    "description": "100% external tools, zero ban risk. Built for you to be the best. Your name at the top, your chance to shine.",
+    "button_catalog": "Access Catalog",
+    "stealth": "Undetectable"
+  },
+  "features": [
+    { "title": "Elite Security", "desc": "External architecture that doesn't interact with the game's memory intrusively." },
+    { "title": "Human Calibration", "desc": "Smoothing algorithms that perfectly replicate pro human movement." },
+    { "title": "Anti-Ban Warranty", "desc": "Extensively tested. Our tech runs in the shadows, totally invisible." }
+  ],
+  "products": {
+    "arsenal": "AVAILABLE ARSENAL",
+    "select_advantage": "Choose your advantage",
+    "lifetime_access": "Lifetime Access",
+    "buy": "Purchase"
+  },
+  "banner": {
+    "cta": "JOIN THE ELITE",
+    "desc": "Dedicated support and constant updates. Don’t play just to participate, play to dominate with total safety.",
+    "discord": "Contact on Discord"
+  },
+  "footer": {
+    "terms": "Terms of Use",
+    "discord": "Discord: @masaricoss",
+    "legal": "Terms of Use",
+    "privacy": "Privacy",
+    "refund": "Refund",
+    "contact": "Contact",
+    "support": "Support 24/7",
+    "rights": "All rights reserved.",
+    "design_system": "Design System: Chrome/Graphite"
+  },
+  "product": {
+    "status": {
+      "active": "Active",
+      "private": "Private"
+    },
+    "aim_color_flex": {
+      "name": "AIM COLOR FLEX",
+      "tagline": "Full access to internal aim color parameters.",
+      "features": [
+        "100% External and Undetectable Execution",
+        "Advanced & Customizable Parameters For Any FPS",
+        "Absolute Control Over Adjustments",
+        "Compatible with Multiple Games and Scenarios"
+      ]
+    },
+    "aim_color_adapts": {
+      "name": "AIM COLOR ADAPTS",
+      "tagline": "Simplified setup and instant effectiveness.",
+      "features": [
+        "100% External and Undetectable",
+        "Perfect for Platforms Like Kovaak’s and Aim Lab",
+        "Immediate Activation — Ready To Use",
+        "Compatible with Any Training Routine"
+      ]
+    },
+    "macro_suite": {
+      "name": "MACRO SUITE",
+      "tagline": "Development upon request.",
+      "features": [
+        "Adapted For Any Requested Game",
+        "Fully Customized",
+        "Priority Updates",
+        "Individually Tested and Optimized",
+        "Safe and Anti-Ban"
+      ]
+    }
+  },
+  "demo_videos": {
+    "1": {
+      "title": "SECURE AIM",
+      "description": "Isolated execution with maximum security."
+    },
+    "2": {
+      "title": "PRECISION OVERLAY",
+      "description": "Universal compatibility with all titles."
+    },
+    "3": {
+      "title": "EXTERNAL CORE",
+      "description": "100% external operation: nothing is injected, altered or manipulated in the game."
+    }
+  }
+}
